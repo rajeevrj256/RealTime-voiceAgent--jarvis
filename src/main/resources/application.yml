@@ -1,0 +1,26 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: jarvis-gateway-java
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+logging:
+  level:
+    com.jarvis.gateway: INFO
+
+jarvis:
+  audio:
+    sample-rate: 16000
+    channels: 1
+    bits-per-sample: 16
+    frame-ms: 20
+    frame-bytes: 640
+  vad:
+    worker-uri: ws://localhost:8765/vad
